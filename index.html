@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izzah Sameen M - Web Designer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background-color: red;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background-color: #b30000;
+      color: white;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    .container {
+      width: 80%;
+      margin: auto;
+      overflow: hidden;
+    }
+
+    .profile {
+      display: flex;
+      justify-content: space-between;
+      padding: 30px 0;
+    }
+    .profile img {
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      border: 5px solid #fff;
+    }
+    .profile .info {
+      flex: 1;
+      padding-left: 20px;
+    }
+    .info h2 {
+      margin: 0;
+      font-size: 2em;
+      color: red;
+    }
+    .info p {
+      font-size: 1.1em;
+      margin: 10px 0;
+    }
+
+    .btn {
+      background-color: red;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .btn:hover {
+      background-color: #cc0000;
+    }
+
+    .projects, .skills {
+      margin-top: 40px;
+    }
+    .projects h2, .skills h2, .contact h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: red;
+    }
+
+    .project {
+      margin-bottom: 20px;
+      text-align: center;
+      border: 2px solid red;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: #fff5f5;
+    }
+    .project a {
+      color: red;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .skills-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .skill {
+      border: 2px solid red;
+      border-radius: 8px;
+      padding: 20px;
+      width: 250px;
+      margin: 10px;
+      background-color: #fff5f5;
+      text-align: center;
+    }
+
+    .contact {
+      background-color: #ffe5e5;
+      padding: 30px 20px;
+      margin-top: 40px;
+      border-top: 3px solid red;
+    }
+    .contact form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .contact input, .contact textarea {
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid red;
+      border-radius: 5px;
+    }
+    .contact button {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .contact button:hover {
+      background-color: #cc0000;
+    }
+
+    footer {
+      background-color: #b30000;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .profile {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .profile .info {
+        padding-left: 0;
+      }
+      .skills-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Header -->
+<header>
+  <div class="container">
+    <h1>Izzah Sameen M</h1>
+    <p>Web Designer | UI/UX Specialist</p>
+  </div>
+</header>
+
+<!-- About -->
+<div class="container profile" id="about">
+  <div class="image">
+    <img src="https://via.placeholder.com/150" alt="Profile photo of Izzah Sameen M">
+  </div>
+  <div class="info">
+    <h2>About Me</h2>
+    <p>Hello! I'm Izzah Sameen M, a passionate software developer who loves creating beautiful, functional, and user-friendly software. With a keen eye for detail and a wish for clean code, I bring ideas to life with an emphasis on UI/UX design.  
+    I also believe in continuous learning and staying updated with the latest design trends and technologies. My goal is to create experiences that not only look good but also feel intuitive and solve real problems for people.</p>
+    <p><strong>Phone:</strong> 9444789410</p>
+    <p><strong>Email:</strong> <a href="mailto:izzahmadurai@gmail.com">izzahmadurai@gmail.com</a></p>
+    <button class="btn" onclick="showAlert()">Contact Me</button>
+  </div>
+</div>
+
+<!-- Projects -->
+<div class="projects container" id="projects">
+  <h2>My Projects</h2>
+  <div class="project">
+    <h3>Personal Portfolio Website</h3>
+    <p>This portfolio itself is my project! It is designed and developed using HTML, CSS, and JavaScript, showcasing my skills, projects, and contact details.</p>
+    <a href="#">View Project</a>
+  </div>
+</div>
+
+<!-- Skills -->
+<div class="skills container" id="skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <div class="skill">
+      <h4>HTML & CSS</h4>
+      <p>Expert in building responsive websites and landing pages.</p>
+    </div>
+    <div class="skill">
+      <h4>JavaScript</h4>
+      <p>Adding interactivity and dynamic features to web pages.</p>
+    </div>
+    <div class="skill">
+      <h4>UI/UX Design</h4>
+      <p>Designing user-centered interfaces that are functional and beautiful.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Section -->
+<div class="contact" id="contact">
+  <h2>Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 Izzah Sameen M | Web Designer</p>
+</footer>
+
+<script>
+  function showAlert() {
+    alert("Thank you for reaching out! I will contact you shortly.");
+  }
+</script>
+
+</body>
+</html>
